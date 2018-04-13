@@ -1,14 +1,14 @@
 # Welcome to the MobileProjectUPF!
 
 ## Serviços Necessários
-* GitHub
-* Travis-CI
+* GitHub [link](https://github.com)
+* Travis-CI [link](https://www.travis-ci.org)
 
 ## Software necessários
 * Android Studio [link](https://developer.android.com/studio/index.html)
 * XCode
 * Homebrew [link](https://brew.sh)
-* travis 
+* Travis CLI
 
 ```gem install travis```
 * nvm
